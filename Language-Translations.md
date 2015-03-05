@@ -6,7 +6,14 @@ When implemented the strings will fall through, using EN-US as the base language
 
 For example, if you wanted to add a translation for the welcome greeting in German:
 
-Strings for `de`:
+
+First you'd create a page called Language Translations [Language iso code], in this case the page title is 
+
+`Language Translations de`
+
+Then the page itself would contain:
+
+    Strings for `de`:
 
       welcomeTo: 'Herzlich Willkommen auf',
 
